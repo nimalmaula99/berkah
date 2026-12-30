@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Titip Sapi Kurban 120 Hari — Berkah Orizin Farm</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .fade-in { animation: fadeIn 0.35s ease-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- ==================== KONFIGURASI NOMOR WHATSAPP ==================== -->
+  <!-- Ganti nomor di bagian <script> paling bawah: const WA_ADMIN = '628xxxxxxxxxx'; -->
+
+  <!-- Header Sticky -->
+  <header class="sticky top-0 z-40 bg-emerald-800/95 backdrop-blur text-white shadow-md">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <img src="https://i.ibb.co.com/gFjcJvsD/Bof.png" alt="Logo Berkah Orizin Farm"
+          class="w-10 h-10 rounded-full object-cover bg-white p-0.5 shrink-0 shadow-sm"
+          onerror="this.src='https://placehold.co/80x80/065f46/ffffff?text=BOF'">
+        <div class="min-w-0">
+          <p class="font-extrabold text-sm sm:text-base leading-tight truncate">Berkah Orizin Farm</p>
+          <p class="text-[11px] text-emerald-100 leading-tight truncate">Program Titip Sapi Kurban</p>
+        </div>
+      </div>
+      <button onclick="kirimWA('Umum')"
+        class="bg-emerald-500 hover:bg-emerald-400 active:scale-95 text-white text-xs sm:text-sm font-bold px-3.5 py-2 rounded-xl transition shadow-sm whitespace-nowrap flex items-center gap-1.5">
+        <span>💬</span> <span>Chat Admin</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-br from-emerald-800 via-emerald-700 to-teal-700 text-white py-12 sm:py-16 px-4">
+    <div class="max-w-5xl mx-auto text-center fade-in">
+      <span class="inline-block bg-amber-400 text-emerald-950 text-xs font-extrabold px-3.5 py-1 rounded-full uppercase tracking-wide mb-4 shadow-sm">
+        Kuota Terbatas • 24 Ekor / Batch
+      </span>
+      <h1 class="text-2xl sm:text-4xl md:text-5xl font-extrabold leading-tight max-w-3xl mx-auto">
+        Siapkan Sapi Kurban Lebih Awal, <span class="text-amber-300">Hemat Jutaan Rupiah</span>
+      </h1>
+      <p class="text-emerald-100 text-sm sm:text-base mt-4 max-w-2xl mx-auto leading-relaxed">
+        Beli bakalan sapi rata-rata <strong>300 kg</strong> sekarang, kami rawat intensif selama <strong>120 hari (4 bulan)</strong> hingga bobot <strong>±408 kg</strong> saat Idul Adha. Sapi hak milik Anda, laporan timbangan tiap bulan!
+      </p>
+
+      <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <button onclick="kirimWA('Paket 1 Ekor')"
+          class="w-full sm:w-auto bg-amber-400 hover:bg-amber-300 active:scale-95 text-emerald-950 font-extrabold text-sm sm:text-base px-6 py-3.5 rounded-2xl shadow-lg transition">
+          💬 Konsultasi &amp; Pilih Sapi via WA
+        </button>
+        <a href="#perbandingan"
+          class="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white font-semibold text-sm sm:text-base px-6 py-3.5 rounded-2xl border border-white/25 transition">
+          Lihat Perbandingan Harga
+        </a>
+      </div>
+
+      <!-- Mini Stats -->
+      <div class="grid grid-cols-3 gap-2.5 sm:gap-4 max-w-2xl mx-auto mt-10">
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-3 border border-white/15">
+          <p class="text-lg sm:text-2xl font-extrabold text-amber-300">300 kg</p>
+          <p class="text-[11px] sm:text-xs text-emerald-100 mt-0.5">Bobot Awal</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-3 border border-white/15">
+          <p class="text-lg sm:text-2xl font-extrabold text-amber-300">120 Hari</p>
+          <p class="text-[11px] sm:text-xs text-emerald-100 mt-0.5">Perawatan</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-3 border border-white/15">
+          <p class="text-lg sm:text-2xl font-extrabold text-amber-300">±408 kg</p>
+          <p class="text-[11px] sm:text-xs text-emerald-100 mt-0.5">Estimasi Akhir</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="max-w-5xl mx-auto px-4 py-10 space-y-12">
+
+    <!-- Cara Kerja -->
+    <section>
+      <div class="text-center mb-6">
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Bagaimana Cara Kerjanya?</h2>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">Transparan, aman, dan dirancang khusus untuk Anda yang berniat berkurban.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3.5">
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-100">
+          <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 font-extrabold flex items-center justify-center mb-3">1</div>
+          <h3 class="font-bold text-slate-900 text-sm">Pilih &amp; Miliki Sapi</h3>
+          <p class="text-xs text-slate-500 mt-1 leading-relaxed">Anda memilih bakalan sapi (±300 kg). Sapi sepenuhnya menjadi hak milik Anda.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-100">
+          <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 font-extrabold flex items-center justify-center mb-3">2</div>
+          <h3 class="font-bold text-slate-900 text-sm">Rawat 120 Hari</h3>
+          <p class="text-xs text-slate-500 mt-1 leading-relaxed">Dirawat intensif oleh tim kandang dengan pakan konsentrat, hijauan, dan vitamin.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-100">
+          <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 font-extrabold flex items-center justify-center mb-3">3</div>
+          <h3 class="font-bold text-slate-900 text-sm">Laporan Rutin</h3>
+          <p class="text-xs text-slate-500 mt-1 leading-relaxed">Terima update foto/video serta hasil timbang bobot sapi secara berkala tiap bulan.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-100">
+          <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 font-extrabold flex items-center justify-center mb-3">4</div>
+          <h3 class="font-bold text-slate-900 text-sm">Terima Beres H-1</h3>
+          <p class="text-xs text-slate-500 mt-1 leading-relaxed">Menjelang Idul Adha, sapi sehat &amp; gemuk siap diantar ke lokasi Anda / masjid.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Perbandingan Harga per Kg -->
+    <section id="perbandingan" class="bg-white rounded-3xl p-5 sm:p-7 shadow-sm border border-slate-100">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-5">
+        <div>
+          <span class="text-xs font-bold text-emerald-700 uppercase tracking-wide">Hitung-hitungan Transparan</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-0.5">Bandingkan Harga per Kg Hidup</h2>
+        </div>
+        <span class="inline-block bg-emerald-50 text-emerald-800 text-xs font-bold px-3 py-1.5 rounded-xl">
+          Hemat Rp2,5 – Rp5,1 Juta / Ekor
+        </span>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse min-w-[520px]">
+          <thead>
+            <tr class="border-b border-slate-200 text-xs text-slate-500 uppercase">
+              <th class="py-3 pr-3">Skema Pembelian</th>
+              <th class="py-3 px-3 text-center">Estimasi Bobot</th>
+              <th class="py-3 px-3 text-right">Harga / Kg Hidup</th>
+              <th class="py-3 pl-3 text-right">Total per Ekor</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100 text-sm">
+            <tr class="bg-emerald-50/70">
+              <td class="py-3.5 pr-3 font-bold text-emerald-900">
+                ✅ Titip Sapi BOF (120 Hari)
+              </td>
+              <td class="py-3.5 px-3 text-center font-semibold text-emerald-800">±408 kg</td>
+              <td class="py-3.5 px-3 text-right font-extrabold text-emerald-700">± Rp67.400 / kg</td>
+              <td class="py-3.5 pl-3 text-right font-extrabold text-emerald-900">Rp27.500.000</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 pr-3 text-slate-700">Beli Mendadak H-7 (Batas Bawah)</td>
+              <td class="py-3.5 px-3 text-center text-slate-600">±408 kg</td>
+              <td class="py-3.5 px-3 text-right font-semibold text-slate-700">Rp73.500 / kg</td>
+              <td class="py-3.5 pl-3 text-right font-bold text-slate-800">± Rp30.000.000</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 pr-3 text-slate-700">Beli Mendadak H-7 (Batas Atas)</td>
+              <td class="py-3.5 px-3 text-center text-slate-600">±408 kg</td>
+              <td class="py-3.5 px-3 text-right font-semibold text-rose-600">Rp80.000 / kg</td>
+              <td class="py-3.5 pl-3 text-right font-bold text-rose-600">± Rp32.640.000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-[11px] text-slate-500 mt-3">*Estimasi kenaikan bobot rata-rata ADG 0,9 kg/hari × 120 hari = +108 kg. Harga pasar H-7 dapat berubah sesuai kondisi daerah.</p>
+    </section>
+
+    <!-- Pilihan Paket -->
+    <section>
+      <div class="text-center mb-6">
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Pilihan Paket All-In (120 Hari)</h2>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">Sudah termasuk bakalan sapi, pakan konsentrat, rumput, kesehatan, tim kandang &amp; dana ta'awun.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- Paket Patungan -->
+        <div class="bg-white rounded-3xl p-5 shadow-sm border border-slate-200 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-slate-500 uppercase">Patungan 7 Orang</span>
+            <h3 class="text-lg font-extrabold text-slate-900 mt-1">1/7 Ekor Sapi</h3>
+            <p class="text-3xl font-extrabold text-emerald-700 mt-3">Rp3,93 <span class="text-base font-semibold text-slate-500">jt/orang</span></p>
+            <ul class="mt-4 space-y-2 text-xs text-slate-600">
+              <li>✓ Estimasi sapi ±408 kg</li>
+              <li>✓ Bebas biaya pakan 120 hari</li>
+              <li>✓ Laporan timbang tiap bulan</li>
+              <li>✓ Cocok untuk keluarga/kantor</li>
+            </ul>
+          </div>
+          <button onclick="kirimWA('Patungan 7 Orang (Rp3,93 jt/orang)')"
+            class="mt-6 w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-xl text-sm transition">
+            Daftar via WhatsApp
+          </button>
+        </div>
+
+        <!-- Paket 1 Ekor (Utama) -->
+        <div class="bg-emerald-800 text-white rounded-3xl p-5 shadow-xl border-2 border-amber-400 flex flex-col justify-between relative">
+          <span class="absolute -top-3 right-5 bg-amber-400 text-emerald-950 text-[10px] font-extrabold px-3 py-1 rounded-full uppercase">
+            Paling Diminati
+          </span>
+          <div>
+            <span class="text-xs font-bold text-emerald-200 uppercase">Pribadi / Keluarga</span>
+            <h3 class="text-lg font-extrabold mt-1">1 Ekor Utuh</h3>
+            <p class="text-3xl font-extrabold text-amber-300 mt-3">Rp27,5 <span class="text-base font-semibold text-emerald-100">juta</span></p>
+            <div class="mt-4 bg-white/10 rounded-2xl p-3 text-xs space-y-1.5 text-emerald-50">
+              <div class="flex justify-between"><span>Bakalan (±300 kg)</span><strong>Rp18.900.000</strong></div>
+              <div class="flex justify-between"><span>Perawatan 120 hari</span><strong>Rp8.000.000</strong></div>
+              <div class="flex justify-between"><span>Dana Ta'awun</span><strong>Rp600.000</strong></div>
+            </div>
+          </div>
+          <button onclick="kirimWA('Paket 1 Ekor Utuh (Rp27,5 juta)')"
+            class="mt-6 w-full bg-amber-400 hover:bg-amber-300 text-emerald-950 font-extrabold py-3 rounded-xl text-sm transition shadow-md">
+            💬 Pesan Sekarang via WA
+          </button>
+        </div>
+
+        <!-- Paket DKM / Komunitas -->
+        <div class="bg-white rounded-3xl p-5 shadow-sm border border-slate-200 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-slate-500 uppercase">DKM / Komunitas</span>
+            <h3 class="text-lg font-extrabold text-slate-900 mt-1">Paket 8 Ekor</h3>
+            <p class="text-3xl font-extrabold text-emerald-700 mt-3">Rp220 <span class="text-base font-semibold text-slate-500">juta</span></p>
+            <ul class="mt-4 space-y-2 text-xs text-slate-600">
+              <li>✓ Prioritas pilih bakalan terbaik</li>
+              <li>✓ Perawatan 1 kandang khusus</li>
+              <li>✓ Laporan performa per ekor</li>
+              <li>✓ Koordinasi pengiriman terjadwal</li>
+            </ul>
+          </div>
+          <button onclick="kirimWA('Paket DKM / 8 Ekor (Rp220 juta)')"
+            class="mt-6 w-full bg-slate-800 hover:bg-slate-900 text-white font-bold py-3 rounded-xl text-sm transition">
+            Tanya Paket DKM
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 py-8 px-4 mt-6">
+    <div class="max-w-5xl mx-auto text-center space-y-2">
+      <p class="font-bold text-white text-sm">Berkah Orizin Farm</p>
+      <p class="text-xs text-slate-400">Program Titip Sapi Kurban 120 Hari • Perawatan Transparan &amp; Terukur</p>
+      <p class="text-[11px] text-slate-500 pt-2">
+        Catatan: Pembelian sapi adalah hak milik penuh pembeli. Estimasi bobot akhir bersifat proyeksi berdasarkan performa kandang.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating Tombol WhatsApp -->
+  <button onclick="kirimWA('Umum')"
+    class="fixed bottom-5 right-5 z-50 bg-emerald-600 hover:bg-emerald-500 active:scale-95 text-white font-bold px-4 py-3 rounded-full shadow-2xl flex items-center gap-2 transition">
+    <span class="text-lg">💬</span>
+    <span class="text-sm hidden sm:inline">Tanya Admin WA</span>
+  </button>
+
+  <script>
+    // =========================================================================
+    // GANTI NOMOR HP ANDA DI SINI (Awali dengan 62, tanpa tanda + atau spasi)
+    // Contoh: '6281234567890'
+    // =========================================================================
+    const WA_ADMIN = '6281234567890';
+
+    function kirimWA(paket) {
+      const pesan =
+        `Assalamu'alaikum Admin Berkah Orizin Farm,\n` +
+        `Saya tertarik dengan program *Titip Sapi Kurban (120 Hari)*.\n` +
+        `Pilihan minat: *${paket}*\n\n` +
+        `Boleh kirimkan info ketersediaan bakalan dan rinciannya? Terima kasih.`;
+
+      const url = `https://wa.me/${WA_ADMIN}?text=${encodeURIComponent(pesan)}`;
+      window.open(url, '_blank');
+    }
+  </script>
+
+</body>
+</html>
